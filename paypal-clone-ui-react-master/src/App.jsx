@@ -1,5 +1,6 @@
 // App.js
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { AuthProvider } from "./context/AuthContext"; // ADD THIS
 import ProtectedRoute from "./components/ProtectedRoute"; // ADD THIS
 import SignupPage from "./pages/SignupPage";
@@ -105,6 +106,7 @@ function App() {
             } 
           /> 
         </Routes>
+        <SpeedInsights />
       </Router>
     </AuthProvider> /* ADD THIS */
   );
